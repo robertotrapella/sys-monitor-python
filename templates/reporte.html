@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de sistema</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f9;
+        }
+
+        .contenedor {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .metricas {
+            color: #555;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>Reporte automatico del sistema</h1>
+        <p>Generando el: <strong>{{fecha_generacion}}</strong></p>
+        <hr>
+        <h2>Resumen del ultimo registro</h2>
+        <ul class="metricas">
+            <li><strong>CPU:</strong> {{ ultima_cpu }}%</li>
+            <li><strong>RAM:</strong> {{ ultima_ram }}%</li>
+            <li><strong>Disco:</strong> {{ ultimo_disco }}%</li>
+        </ul>
+    </div>
+</body>
+
+</html>

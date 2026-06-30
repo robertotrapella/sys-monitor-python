@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+logs/historial.csv
+logs/ultimo_correo.txt
+reports/
+config.yaml
